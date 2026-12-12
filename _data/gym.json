@@ -161,7 +161,7 @@
       "featured": false,
       "bestFor": "One coached class while you're in town, or anyone who's already used their free first class. Wellness center included.",
       "ctaLabel": "Buy Drop-In",
-      "ctaHref": "https://app.chalkitpro.com/gymProductLink/754/prod_TmRdqYxSRVMV2f/13440/",
+      "ctaHref": "https://app.chalkitpro.com/dropIns/754/18023",
       "ctaExternal": true
     },
     {
@@ -170,9 +170,9 @@
       "amount": "95",
       "unit": "/week",
       "featured": true,
-      "bestFor": "Seven days of unlimited classes, wellness center, and full facility access. Cheaper than four separate drop-ins.",
+      "bestFor": "7 classes within 7 days of your first class. Book each class when you're ready, from your pass page. Wellness center and full facility access included.",
       "ctaLabel": "Buy Week Pass",
-      "ctaHref": "https://app.chalkitpro.com/gymProductLink/754/prod_TmRiaLLHwsRPig/13441/",
+      "ctaHref": "https://app.chalkitpro.com/dropIns/754/18024",
       "ctaExternal": true
     }
   ],
