@@ -13,7 +13,9 @@
        both on phones. #}
     <div class="nav-cta">
       <a class="btn btn-primary" href="{{ site.primaryCta.url }}">{{ site.primaryCta.label }}</a>
+      {%- if not singleCta %}
       <a class="btn btn-primary nav-cta-dropin" href="{{ site.pricing.visitOptions[1].ctaHref }}" target="_blank" rel="noopener">Drop in — {{ site.pricing.visitOptions[1].price }}</a>
+      {%- endif %}
     </div>
     <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
   </nav>

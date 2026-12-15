@@ -73,7 +73,9 @@
 <div class="sticky-cta">
   <div class="sticky-cta-inner">
     <a class="btn btn-primary" href="{{ site.primaryCta.url }}">Free intro</a>
+    {%- if not singleCta %}
     <a class="btn btn-primary" href="{{ site.pricing.visitOptions[1].ctaHref }}" target="_blank" rel="noopener">Drop in — {{ site.pricing.visitOptions[1].price }}</a>
+    {%- endif %}
   </div>
 </div>
 
