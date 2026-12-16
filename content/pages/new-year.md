@@ -1,9 +1,9 @@
 ---
 layout: layouts/base.njk
-permalink: /new-year/
+permalink: /offers/
 title: "New Year, Stronger You: 3 Months for $399 at Alpine CrossFit"
 description: "New member offer at Alpine CrossFit in Wheat Ridge: 3 months of Unlimited for $399, paid upfront. Foundations included for people new to CrossFit. Book a free intro to get started."
-canonical: "https://alpinecrossfit.com/new-year/"
+canonical: "https://alpinecrossfit.com/offers/"
 noindex: true
 sitemap: false
 # One button only on this page (Lisa, Dec 13): hides the Drop-in buttons

@@ -15,7 +15,7 @@ trustStrip: "<span>Month-to-month</span><span class=\"sep\">·</span><span>No co
 announcement:
   eyebrow: "New Member Offer"
   text: "3 months for $399."
-  href: "/new-year/"
+  href: "/offers/"
   linkLabel: "See the offer →"
 faqEyebrow: "Pricing FAQ"
 faqHeading: "Pricing questions."
