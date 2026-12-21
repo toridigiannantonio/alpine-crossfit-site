@@ -11,6 +11,12 @@ heroCtas:
   - { label: "Book a free intro", href: "/free-intro/", style: "btn-primary btn-lg" }
   - { label: "Drop in — {{ site.pricing.visitOptions[1].price }}", href: "{{ site.pricing.visitOptions[1].ctaHref }}", style: "btn-primary btn-lg" }
 trustStrip: "<span>Month-to-month</span><span class=\"sep\">·</span><span>No contracts</span><span class=\"sep\">·</span><span>No initiation fees</span>"
+# New Year offer banner (Q1 2027). Delete these 4 lines when the offer ends.
+announcement:
+  eyebrow: "New Member Offer"
+  text: "3 months for $399."
+  href: "/offers/"
+  linkLabel: "See the offer →"
 faqEyebrow: "Pricing FAQ"
 faqHeading: "Pricing questions."
 faqIds:
